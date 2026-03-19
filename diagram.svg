@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+  <!-- Left: Fresh address -->
+  <text x="160" y="50" text-anchor="middle" font-size="15" font-weight="300" letter-spacing="0.1em" fill="#000">FRESH ADDRESS</text>
+
+  <line x1="160" y1="78" x2="160" y2="115" stroke="#000" stroke-width="0.75"/>
+  <text x="160" y="140" text-anchor="middle" font-size="17" font-weight="300">address</text>
+  <text x="160" y="162" text-anchor="middle" font-size="13" fill="#999" font-weight="300">(hash)</text>
+
+  <line x1="160" y1="180" x2="160" y2="217" stroke="#000" stroke-width="0.75"/>
+  <text x="160" y="242" text-anchor="middle" font-size="17" font-weight="300">public key</text>
+  <text x="160" y="264" text-anchor="middle" font-size="13" fill="#999" font-weight="300">(hidden)</text>
+
+  <line x1="160" y1="282" x2="160" y2="310" stroke="#000" stroke-width="0.75"/>
+
+  <!-- X mark -->
+  <line x1="148" y1="310" x2="172" y2="334" stroke="#000" stroke-width="1.8"/>
+  <line x1="172" y1="310" x2="148" y2="334" stroke="#000" stroke-width="1.8"/>
+
+  <!-- Right: Reused address -->
+  <text x="480" y="50" text-anchor="middle" font-size="15" font-weight="300" letter-spacing="0.1em" fill="#000">REUSED ADDRESS</text>
+
+  <line x1="480" y1="78" x2="480" y2="115" stroke="#000" stroke-width="0.75"/>
+  <text x="480" y="140" text-anchor="middle" font-size="17" font-weight="300">address</text>
+  <text x="480" y="162" text-anchor="middle" font-size="13" fill="#999" font-weight="300">(hash)</text>
+
+  <line x1="480" y1="180" x2="480" y2="217" stroke="#000" stroke-width="0.75"/>
+  <text x="480" y="242" text-anchor="middle" font-size="17" font-weight="300">public key</text>
+  <text x="480" y="264" text-anchor="middle" font-size="13" fill="#999" font-weight="300">(exposed)</text>
+
+  <line x1="480" y1="282" x2="480" y2="326" stroke="#000" stroke-width="0.75"/>
+  <!-- Arrow -->
+  <polygon points="475,320 485,320 480,330" fill="#000"/>
+
+  <text x="480" y="355" text-anchor="middle" font-size="17" font-weight="300">private key</text>
+  <text x="480" y="377" text-anchor="middle" font-size="13" fill="#999" font-weight="300">(derivable)</text>
+
+  <!-- Bottom CTA -->
+  <text x="320" y="425" text-anchor="middle" font-size="15" font-weight="400" letter-spacing="0.02em">· Don't reuse Bitcoin addresses.</text>
+
+</svg>
