@@ -1,0 +1,25 @@
+name: Identity Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check-identity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify no personal identity in commits
+        run: |
+          VIOLATIONS=$(git log --format='%ae %ce' | grep -v 'z2a@z2a.io' | head -5)
+          if [ -n "$VIOLATIONS" ]; then
+            echo "FAIL: personal identity found in commits"
+            echo "$VIOLATIONS"
+            exit 1
+          fi
+          echo "PASS: all commits use z2a@z2a.io"
